@@ -1,0 +1,19 @@
+{
+  "name": "米环相册",
+  "icon": "icon.png",
+  "version": "1.3.0",
+  "description": "米环相册：导入照片和视频，转换后直接发到已连接的手表，或生成取件码让手表联网取件。",
+  "author": "Chess Studio",
+  "website": "https://cloudband.store",
+  "entry": "plugin.wasm",
+  "wasi_version": 3,
+  "api_level": 4,
+  "permissions": [
+    "device",
+    "interconnect",
+    "register_interconnect_recv",
+    "network",
+    "browser",
+    "thirdpartyapp"
+  ]
+}
